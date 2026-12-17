@@ -1,14 +1,15 @@
 # Interface C++Builder (VCL)
 
-Ce dossier doit contenir le projet de l'interface, à copier depuis
-`C:\Users\bouba\OneDrive\Documents\Embarcadero\Studio\Projects\` :
+Ce dossier contient le projet de l'interface :
 
 - `SentinelIHM.cbproj`
 - `SentinelIHM.cpp`
 - `Unit1.cpp`, `Unit1.h`, `Unit1.dfm`
 - `SentinelIHMPCH1.h`
 
-Le moteur C est celui de `src/c/log_engine.c` et `include/log_engine.h`.
+Le moteur C n'est pas dupliqué ici : il est dans `src/c/` (`log_engine.c`, `detection.c`, `auth_parser.c`)
+et `include/` (`log_engine.h`, `detection.h`). Dans C++Builder, les ajouter au projet
+(clic droit sur le projet, *Add...*) et ajouter `include/` aux chemins d'inclusion.
 
 ## Composants de la fiche (Form1)
 
