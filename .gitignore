@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.vcxproj.filters
+
+# C++Builder
+Win32/
+Win64/
+Win64x/
+__history/
+__recovery/
+*.obj
+*.o
+*.tds
+*.pch
+*.ilc
+*.ild
+*.ilf
+*.ils
+*.map
+*.identcache
+*.local
+*.stat
+*.dsk
+*.drc
+
+# Executables et bibliotheques (a publier dans GitHub Releases, pas dans le code)
+*.exe
+*.dll
+*.lib
+
+# Systeme
+Thumbs.db
+desktop.ini
