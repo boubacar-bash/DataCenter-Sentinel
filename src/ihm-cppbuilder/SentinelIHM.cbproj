@@ -179,6 +179,12 @@
         <AppDPIAwarenessMode>PerMonitorV2</AppDPIAwarenessMode>
     </PropertyGroup>
     <ItemGroup>
+        <CppCompile Include="auth_parser.c">
+            <BuildOrder>4</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="detection.c">
+            <BuildOrder>5</BuildOrder>
+        </CppCompile>
         <CppCompile Include="log_engine.c">
             <BuildOrder>3</BuildOrder>
         </CppCompile>
